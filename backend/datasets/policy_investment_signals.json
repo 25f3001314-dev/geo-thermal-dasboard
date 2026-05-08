@@ -1,0 +1,20 @@
+[
+  {
+    "region": "India",
+    "policy_strength": 81,
+    "grid_readiness": 84,
+    "private_capital_billion": 6.8
+  },
+  {
+    "region": "Asia-Pacific",
+    "policy_strength": 76,
+    "grid_readiness": 79,
+    "private_capital_billion": 11.2
+  },
+  {
+    "region": "EU",
+    "policy_strength": 88,
+    "grid_readiness": 86,
+    "private_capital_billion": 9.1
+  }
+]

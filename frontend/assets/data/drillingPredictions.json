@@ -1,0 +1,23 @@
+[
+  {
+    "site": "Puga Valley",
+    "successProbability": 82,
+    "depthKm": 2.7,
+    "temperatureC": 235,
+    "expectedMW": 92
+  },
+  {
+    "site": "Tattapani Belt",
+    "successProbability": 76,
+    "depthKm": 2.2,
+    "temperatureC": 201,
+    "expectedMW": 58
+  },
+  {
+    "site": "Cambay Rift",
+    "successProbability": 71,
+    "depthKm": 3.0,
+    "temperatureC": 248,
+    "expectedMW": 105
+  }
+]

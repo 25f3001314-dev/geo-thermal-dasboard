@@ -1,0 +1,38 @@
+[
+  {
+    "site": "Puga Valley",
+    "state": "Ladakh",
+    "temperature_c": 235,
+    "depth_km": 2.7,
+    "porosity": 0.19,
+    "permeability": 0.61,
+    "distance_to_grid_km": 37
+  },
+  {
+    "site": "Tattapani Belt",
+    "state": "Chhattisgarh",
+    "temperature_c": 201,
+    "depth_km": 2.2,
+    "porosity": 0.17,
+    "permeability": 0.57,
+    "distance_to_grid_km": 24
+  },
+  {
+    "site": "Manikaran Cluster",
+    "state": "Himachal Pradesh",
+    "temperature_c": 210,
+    "depth_km": 2.1,
+    "porosity": 0.16,
+    "permeability": 0.53,
+    "distance_to_grid_km": 19
+  },
+  {
+    "site": "Cambay Rift",
+    "state": "Gujarat",
+    "temperature_c": 248,
+    "depth_km": 3.0,
+    "porosity": 0.21,
+    "permeability": 0.58,
+    "distance_to_grid_km": 41
+  }
+]

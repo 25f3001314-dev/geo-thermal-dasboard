@@ -1,0 +1,7 @@
+[
+  { "sector": "Coal & Thermal", "current": 490, "transitioned": 120 },
+  { "sector": "Oil & Gas", "current": 310, "transitioned": 140 },
+  { "sector": "Solar Utility", "current": 220, "transitioned": 90 },
+  { "sector": "Wind Systems", "current": 180, "transitioned": 75 },
+  { "sector": "Geothermal Ops", "current": 95, "transitioned": 210 }
+]

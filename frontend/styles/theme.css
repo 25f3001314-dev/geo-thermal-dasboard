@@ -1,0 +1,36 @@
+:root {
+  --bg-primary: #030711;
+  --bg-secondary: #081528;
+  --bg-glass: rgba(14, 33, 64, 0.45);
+  --border-glass: rgba(102, 208, 255, 0.22);
+  --text-main: #eaf4ff;
+  --text-dim: #8fb0d1;
+  --accent-cyan: #30d5ff;
+  --accent-green: #8effb6;
+  --accent-orange: #ffc857;
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(53, 92, 131, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(53, 92, 131, 0.2) 1px, transparent 1px),
+    radial-gradient(circle at 15% 15%, rgba(48, 213, 255, 0.16), transparent 35%),
+    radial-gradient(circle at 85% 20%, rgba(142, 255, 182, 0.12), transparent 30%);
+  background-size: 42px 42px, 42px 42px, 100% 100%, 100% 100%;
+}
+
+.glass-card {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+.scroll-skin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-skin::-webkit-scrollbar-thumb {
+  background: rgba(48, 213, 255, 0.35);
+  border-radius: 10px;
+}

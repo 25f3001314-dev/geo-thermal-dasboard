@@ -1,0 +1,44 @@
+[
+  {
+    "country": "Iceland",
+    "capacityGW": 0.8,
+    "co2SavingsMt": 4.2,
+    "aiReadiness": 95,
+    "investment": "Very High"
+  },
+  {
+    "country": "Kenya",
+    "capacityGW": 1.1,
+    "co2SavingsMt": 6.4,
+    "aiReadiness": 91,
+    "investment": "High"
+  },
+  {
+    "country": "Indonesia",
+    "capacityGW": 2.4,
+    "co2SavingsMt": 15.9,
+    "aiReadiness": 89,
+    "investment": "High"
+  },
+  {
+    "country": "India",
+    "capacityGW": 0.4,
+    "co2SavingsMt": 8.5,
+    "aiReadiness": 87,
+    "investment": "Rising"
+  },
+  {
+    "country": "USA",
+    "capacityGW": 3.7,
+    "co2SavingsMt": 22.8,
+    "aiReadiness": 90,
+    "investment": "Very High"
+  },
+  {
+    "country": "New Zealand",
+    "capacityGW": 1.2,
+    "co2SavingsMt": 7.1,
+    "aiReadiness": 92,
+    "investment": "High"
+  }
+]

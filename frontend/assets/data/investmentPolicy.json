@@ -1,0 +1,7 @@
+[
+  { "quarter": "Q1-26", "policyScore": 68, "investmentBillion": 4.6 },
+  { "quarter": "Q2-26", "policyScore": 72, "investmentBillion": 5.4 },
+  { "quarter": "Q3-26", "policyScore": 75, "investmentBillion": 6.1 },
+  { "quarter": "Q4-26", "policyScore": 77, "investmentBillion": 6.8 },
+  { "quarter": "Q1-27", "policyScore": 81, "investmentBillion": 7.2 }
+]

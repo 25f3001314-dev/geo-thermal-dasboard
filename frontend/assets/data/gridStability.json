@@ -1,0 +1,8 @@
+[
+  { "year": "2026", "solar": 48, "wind": 54, "geothermal": 88, "hydro": 75 },
+  { "year": "2027", "solar": 50, "wind": 58, "geothermal": 89, "hydro": 76 },
+  { "year": "2028", "solar": 53, "wind": 60, "geothermal": 90, "hydro": 77 },
+  { "year": "2029", "solar": 55, "wind": 62, "geothermal": 92, "hydro": 79 },
+  { "year": "2030", "solar": 57, "wind": 64, "geothermal": 93, "hydro": 80 },
+  { "year": "2031", "solar": 58, "wind": 66, "geothermal": 94, "hydro": 82 }
+]

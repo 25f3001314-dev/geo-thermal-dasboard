@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Puga Valley",
+    "country": "India",
+    "region": "Ladakh",
+    "lat": 33.62,
+    "lng": 78.35,
+    "heatMW": 320,
+    "risk": "Medium",
+    "aiScore": 88
+  },
+  {
+    "name": "Tattapani Belt",
+    "country": "India",
+    "region": "Chhattisgarh",
+    "lat": 23.45,
+    "lng": 83.16,
+    "heatMW": 180,
+    "risk": "Low",
+    "aiScore": 82
+  },
+  {
+    "name": "Manikaran Cluster",
+    "country": "India",
+    "region": "Himachal Pradesh",
+    "lat": 32.03,
+    "lng": 77.35,
+    "heatMW": 150,
+    "risk": "Low",
+    "aiScore": 80
+  },
+  {
+    "name": "Taupo Volcanic Zone",
+    "country": "New Zealand",
+    "region": "North Island",
+    "lat": -38.72,
+    "lng": 176.08,
+    "heatMW": 960,
+    "risk": "Low",
+    "aiScore": 93
+  },
+  {
+    "name": "Hellisheidi Field",
+    "country": "Iceland",
+    "region": "Hengill",
+    "lat": 64.03,
+    "lng": -21.4,
+    "heatMW": 430,
+    "risk": "Low",
+    "aiScore": 95
+  },
+  {
+    "name": "Olkaria Complex",
+    "country": "Kenya",
+    "region": "Naivasha",
+    "lat": -0.89,
+    "lng": 36.31,
+    "heatMW": 840,
+    "risk": "Medium",
+    "aiScore": 91
+  },
+  {
+    "name": "The Geysers",
+    "country": "USA",
+    "region": "California",
+    "lat": 38.78,
+    "lng": -122.75,
+    "heatMW": 1517,
+    "risk": "Medium",
+    "aiScore": 90
+  },
+  {
+    "name": "Wayang Windu",
+    "country": "Indonesia",
+    "region": "West Java",
+    "lat": -7.14,
+    "lng": 107.65,
+    "heatMW": 630,
+    "risk": "Medium",
+    "aiScore": 87
+  }
+]
